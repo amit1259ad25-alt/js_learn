@@ -1,0 +1,35 @@
+<!-- ∙ The preventDefault() method is used to stop the browser from performing its default action when a event occurs. It allows developers to implement custom behavior instead of the broswer's built-in response.
+∙ prevents the default behavior of an event using event.preventDefault(), 
+∙ Commonly used wiht forms, links, and keyboard events. 
+. Does not stop event propagation; use stopPropagation() if needed.  -->
+
+<!-- Create HTML structure with event and function that needs to prevent the default actions. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Prevent Default</title>
+</head>
+
+<body>
+    <a href="https://www.example.com/" 
+        onclick="return handleClick()">
+        Click me
+    </a>
+    <script>
+        function handleClick() {
+            alert("Event handled");
+        }
+    </script>
+</body>
+
+</html>
+
+<!-- Examples to prevent the default action of an event in JavaScript -->
+<!-- 1. Using return statement to prevent the default action : 
+  Returning false from an event handler can prevent the default action for some events. However, it is not recommended because event.preventDefault() provides a more reliable approach.-->
+
+<!-- 2. Using the preventDefault() method to prevent the default action  :  The preventDefault() method is the standard way to prevent an event's default action. It is called on the event object inside the event handler and is widely supported across modern browsers. For example, it can prevent a link from opening a new page or stop a form from submitting automatically.-->
+ 

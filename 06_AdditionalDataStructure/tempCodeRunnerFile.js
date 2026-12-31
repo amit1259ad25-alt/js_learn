@@ -1,0 +1,1 @@
+weakSet.delete(obj1)
